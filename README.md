@@ -1,4 +1,4 @@
-# Supplementary material: weak-key master-key recovery on Blink64a and Blink64b
+# weak-key master-key recovery on Blink64a and Blink64b
 
 Three programs:
 - `blink_attack` runs the attack of the paper on random keys of the weak-key space WK. It can run
